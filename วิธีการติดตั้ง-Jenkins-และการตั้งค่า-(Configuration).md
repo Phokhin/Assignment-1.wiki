@@ -63,3 +63,30 @@ java -jar jenkins.war เพื่อทำการRun jenkins
 
 20.หลังจาก run เสร็จให้ทำการเช็คผล โดยกดไปยังคิวของการรันที่เสร็จแล้วกดไปที่ Console Output เพื่อเช็คผลการ run
 ![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/21.PNG)
+
+# ทำงานร่วมกับ Robotframework
+
+21.ให้เตรียม testcase จากไฟล์ robot ให้เรียบร้อย
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/25.PNG)
+
+22.แล้ว upload ไฟล์ดังกล่าวขึ้นใน Git ให้เรียบร้อย
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/26.PNG)
+
+23.ให้กลับมาหน้า Dashboard แล้วกดไปที่ new item เพื่อสร้าง project
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/22.PNG)
+
+24.ให้กรอกชื่อให้เรียบร้อย แล้วกดไปที่ตัวเลือก freestype project แล้วกด ok
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/23.PNG)
+
+25.ให้ใส่ URL ของ Git ที่มีไฟล์ robot ที่ได้ upload ไว้ และเปลี่ยนในช่อง Branch Specifier จาก*/master เป็น */main 
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/24.PNG)
+
+26.ไปที่หัวข้อ Build แล้วกดที่ add build step แล้วกดเลือก command สำหรับ run ที่ต้องการ ให้ใส่คำสั่ง pybot ตามด้วยชื่อไฟล์ robot ที่ upload ไว้ กด Apply และ Save
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/27.PNG)
+
+27.หลังจากกลับมาที่หน้าของ project ให้กด build Now ให้ทำการรัน ระหว่างการรัน ระบบจะทำตาม test case ที่เราได้เขียนไว้ใน robot ที่ upload ไว้
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/28.PNG)
+
+28.หลังจาก run เสร็จให้ทำการเช็คผล โดยกดไปยังคิวของการรันที่เสร็จแล้วกดไปที่ Console Output เพื่อเช็คผลการ run
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/29.PNG)
+
