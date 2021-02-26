@@ -81,8 +81,11 @@ java -jar jenkins.war เพื่อทำการRun jenkins
 25.ให้ใส่ URL ของ Git ที่มีไฟล์ robot ที่ได้ upload ไว้ และเปลี่ยนในช่อง Branch Specifier จาก*/master เป็น */main 
 ![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/24.PNG)
 
-26.ไปที่หัวข้อ Build แล้วกดที่ add build step แล้วกดเลือก command สำหรับ run ที่ต้องการ ให้ใส่คำสั่ง pybot ตามด้วยชื่อไฟล์ robot ที่ upload ไว้ กด Apply และ Save
+26.ไปที่หัวข้อ Build แล้วกดที่ add build step แล้วกดเลือก command สำหรับ run ที่ต้องการ ให้ใส่คำสั่ง pybot ตามด้วยชื่อไฟล์ robot ที่ upload ไว้ 
 ![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/27.PNG)
+
+27.หลังจากเขียนโค้ดเสร็จให้ไปที่หัวข้อ Post-build Actions แล้วเลือก Publish Robot Framework test results เพื่อให้แสดง Robot Framework Test Result ได้ กด Apply และ Save
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/31.PNG)
 
 27.หลังจากกลับมาที่หน้าของ project ให้กด build Now ให้ทำการรัน ระหว่างการรัน ระบบจะทำตาม test case ที่เราได้เขียนไว้ใน robot ที่ upload ไว้
 ![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/28.PNG)
@@ -90,3 +93,7 @@ java -jar jenkins.war เพื่อทำการRun jenkins
 28.หลังจาก run เสร็จให้ทำการเช็คผล โดยกดไปยังคิวของการรันที่เสร็จแล้วกดไปที่ Console Output เพื่อเช็คผลการ run
 ![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/29.PNG)
 
+# ผลลัพธ์การทดสอบของ Robot framework
+
+29.หลังจาก run เสร็จให้ทำการเช็คผลลัพธ์การทดสอบของ Robot framework โดยกดไปที่ Robot Result เพื่อแสดงหน้า Robot Framework Test Results
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/30.PNG)
