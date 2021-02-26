@@ -1,4 +1,4 @@
-#การติดตั้ง Jenkins 
+# การติดตั้ง Jenkins 
 1.เริ่มแรกให้ทำการ download jenkin จาก https://jenkins.io/download/ แล้วกด download ที่ Generic Java package(.war)
 ![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/1.PNG)
 
@@ -25,4 +25,41 @@ java -jar jenkins.war เพื่อทำการRun jenkins
 ![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/8.PNG)
 
 # Pull code จาก GitHub
-9.
+
+9.หลังจากที่เราเข้าหน้าหลักของ jenkins ได้ให้ทำการกดไปที่ New Item ก็จะพบกับหน้าด้านล่าง ให้ใส่ชื่อให้เรียบร้อย แล้วกดไปที่ตัวเลือก Freestyle project แล้วกด ok 
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/10.PNG)
+
+10.หลังจากกดปุ่ม ok แล้วจะเด้งมาที่หน้านี้
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/11.PNG)
+
+11.ให้ทำการติ๊กไปที่ Git แล้วกรอก URL ของ Git ที่เราต้องการเชื่อมแล้วใส่ช่อง Branches to build เป็น */main ดังรูปด้านล่าง
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/12.PNG)
+
+12.เลื่อนถึง Build Triggers ให้ติ๊ก Poll SCM แล้วเขียนในช่อง Schedule เป็น * * * * *  แล้วกดที่ปุ่ม Apply และ Save
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/13.PNG)
+
+13.หลังจากที่กด save แล้วจะเด้งมาที่หน้าของ project ให้เราทำการกดไปที่ Build Now เพื่อทำการ Run
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/14.PNG)
+
+14.หลังจาก Run เสร้จแล้ว เราสามารถตรวจสอบผลของการ run ได้โดยกดไปที่ Workspace ถ้าพบว่ามีไฟล์จาก Git เข้ามาแล้วแสดงว่า pull สำเร็จ
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/15.PNG)
+
+# Compile code
+
+15.กดกลับไปที่หน้า Dashboard แล้วกดไปที่ new item เพื่อสร้าง project ใหม่
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/16.PNG)
+
+16.ให้ทำการตั้งชื่อให้เรียบร้อย แล้วกดไปที่ตัวเลือก Pipeline แล้วกด ok
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/17.PNG)
+
+17.จะเข้าสู่หน้า pipeline
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/18.PNG)
+
+18.ให้เลื่อไปยังหัวข้อ Pipeline แล้วจึงใส่โค้ดที่ต้องการรันใน Script แล้วกดไปที่ Apply และ Save
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/19.PNG)
+
+19.ให้เราทำการกดไปที่ Build Now เพื่อทำการ Run
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/20.PNG)
+
+20.หลังจาก run เสร็จให้ทำการเช็คผล โดยกดไปยังคิวของการรันที่เสร็จแล้วกดไปที่ Console Output เพื่อเช็คผลการ run
+![](https://github.com/Phokhin/Assignment-1/blob/main/Assignment-1/image_jenkins/21.PNG)
